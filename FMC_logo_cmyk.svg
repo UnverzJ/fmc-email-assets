@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   viewBox="0 0 308.44 85"
+   height="85"
+   width="308.44"
+   xml:space="preserve"
+   id="svg2"
+   version="1.1"><metadata
+     id="metadata8"><rdf:RDF><cc:Work
+         rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
+     id="defs6" /><g
+     transform="matrix(1.3333333,0,0,-1.3333333,0,85)"
+     id="g10"><g
+       transform="scale(0.1)"
+       id="g12"><path
+         id="path14"
+         style="fill:#ee2c30;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="m 830.445,0 v 637.551 c 0,0 231.905,0 284.055,0 57.11,0 93.18,-46.242 110.56,-107.071 17.39,-60.839 54.8,-219.218 54.8,-219.218 0,0 41.41,170.551 53.84,216.785 12.41,46.23 50.11,109.504 104.74,109.504 54.63,0 295.82,0 295.82,0 V 0 H 1508.31 V 446.809 L 1393.83,0 h -228.9 L 1051.42,446.809 V 0 H 830.445 v 0" /><path
+         id="path16"
+         style="fill:#ee2c30;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="m 2009.07,318.773 c -2.49,70.575 57.09,131.403 121.66,131.403 74.48,0 182.61,0 182.61,0 v 187.375 c 0,0 -168.95,0 -238.47,0 -134.08,0 -285.28,-102.207 -285.28,-318.778 C 1789.59,102.207 1940.79,0 2074.87,0 c 69.52,0 238.47,0 238.47,0 v 187.371 c 0,0 -108.13,0 -182.61,0 -64.57,0 -124.15,60.844 -121.66,131.402 v 0" /><path
+         id="path18"
+         style="fill:#ee2c30;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="M 771.156,473.965 V 637.551 H 253.219 V 404.133 H 98.9414 C 44.2969,404.133 0,359.836 0,305.191 0,250.547 44.2969,206.25 98.9414,206.25 H 253.219 V 0 H 490.57 v 206.25 h 150.969 c 54.645,0 98.941,44.297 98.941,98.938 0,54.648 -44.296,98.945 -98.941,98.945 H 490.57 v 69.832 h 280.586" /></g></g></svg>
